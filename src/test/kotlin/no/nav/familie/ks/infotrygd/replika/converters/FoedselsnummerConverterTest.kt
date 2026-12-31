@@ -8,7 +8,7 @@ import org.junit.jupiter.api.Test
 class FoedselsnummerConverterTest {
     private val converter = FoedselNrConverter()
 
-    private val str = "01015450572" // TestData.foedselsNr(foedselsdato = LocalDate.of(1854, 1, 1))
+    private val str = "01415472168"
     private val fnr = Foedselsnummer(str)
 
     @Test
