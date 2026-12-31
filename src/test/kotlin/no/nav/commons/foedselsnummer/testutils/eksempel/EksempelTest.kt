@@ -10,7 +10,7 @@ import java.time.LocalDate
 class EksempelTest {
     @Test
     fun foedselsnummer() {
-        val fnr = Foedselsnummer("01015450572")
+        val fnr = Foedselsnummer("01415472168")
         assertThat(fnr.kjoenn).isEqualTo(Kjoenn.MANN)
     }
 
